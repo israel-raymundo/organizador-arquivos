@@ -1,0 +1,83 @@
+[18/05/2026 13:39:18] relatorio.pdf → Documentos/
+[18/05/2026 13:39:18] video_reuniao.mp4 → Videos/
+[18/05/2026 13:39:18] arquivo.zip → Compactados/
+[18/05/2026 13:39:18] script.py → Codigo/
+[18/05/2026 13:39:18] musica.mp3 → Audio/
+[18/05/2026 13:39:18] contrato.docx → Documentos/
+[18/05/2026 13:39:18] planilha_vendas.xlsx → Planilhas/
+[18/05/2026 13:39:18] dados.csv → Planilhas/
+[18/05/2026 13:39:18] anotacoes.txt → Documentos/
+[18/05/2026 13:39:18] foto_viagem.jpg → Imagens/
+[18/05/2026 13:39:18] ✅ Organização concluída. 10 arquivo(s) movido(s).
+
+[18/05/2026 10:54:35] 509647391_18171194308337786_627741257733049278_n.jpg → Imagens/
+[18/05/2026 10:54:35] desktop.ini → Outros/
+[18/05/2026 10:54:35] WhatsApp Image 2026-04-09 at 15.44.05.jpeg → Imagens/
+[18/05/2026 10:54:35] ✅ Organização concluída. 3 arquivo(s) movido(s).
+
+[18/05/2026 10:56:25] 1709328020385-attachment.x-yaml → Outros/
+[18/05/2026 10:56:25] 1744969268767.jfif → Outros/
+[18/05/2026 10:56:25] anki-launcher-25.09-windows.exe → Outros/
+[18/05/2026 10:56:25] Avee Player Installer.exe → Outros/
+[18/05/2026 10:56:25] BakkesModSetup.zip → Compactados/
+[18/05/2026 10:56:25] Black and White Minimalist Professional LinkedIn Banner.png → Imagens/
+[18/05/2026 10:56:25] CapCut_7564118944731234305_installer.exe → Outros/
+[18/05/2026 10:56:25] Certificado_Engenharia de Prompt.pdf → Documentos/
+[18/05/2026 10:56:25] ChromeSetup.exe → Outros/
+[18/05/2026 10:56:25] Claude Setup.exe → Outros/
+[18/05/2026 10:56:25] cursoemvideo-algoritmos-1.zip → Compactados/
+[18/05/2026 10:56:25] DaVinci_Resolve_18.6.6_Windows.zip → Compactados/
+[18/05/2026 10:56:25] DaVinci_Resolve_19.0.1_Windows.zip → Compactados/
+[18/05/2026 10:56:25] DaVinci_Resolve_20.2.2_Windows.zip → Compactados/
+[18/05/2026 10:56:25] desktop.ini → Outros/
+[18/05/2026 10:56:25] DiscordSetup.exe → Outros/
+[18/05/2026 10:56:25] forge-1.21.1-52.0.16-installer (1).jar → Outros/
+[18/05/2026 10:56:25] Git-2.53.0.2-64-bit.exe → Outros/
+[18/05/2026 10:56:25] github-recovery-codes.txt → Documentos/
+[18/05/2026 10:56:25] hamachi (1).msi → Outros/
+[18/05/2026 10:56:25] hamachi (2).msi → Outros/
+[18/05/2026 10:56:25] hamachi.msi → Outros/
+[18/05/2026 10:56:25] idea-2026.1.2.exe → Outros/
+[18/05/2026 10:56:25] Install iCUE.exe → Outros/
+[18/05/2026 10:56:25] Israel_Felipe_Curriculo.docx → Documentos/
+[18/05/2026 10:56:25] Israel_Felipe_desenvolverdor_backend_junior.pdf → Documentos/
+[18/05/2026 10:56:25] jdk-20.0.2_windows-x64_bin.msi → Outros/
+[18/05/2026 10:56:25] jre-8u421-windows-x64.exe → Outros/
+[18/05/2026 10:56:25] MedalSetup.MjIxMzE0NjM2LDEsbm9yZWY=.exe → Outros/
+[18/05/2026 10:56:25] MediaCreationTool_Win11_23H2.exe → Outros/
+[18/05/2026 10:56:25] mysql-installer-community-8.0.45.0 (1).msi → Outros/
+[18/05/2026 10:56:25] mysql-installer-community-8.0.45.0 (2).msi → Outros/
+[18/05/2026 10:56:25] mysql-installer-community-8.0.45.0.msi → Outros/
+[18/05/2026 10:56:25] mysql-installer-web-community-8.0.45.0.msi → Outros/
+[18/05/2026 10:56:25] mysql-workbench-community-8.0.46-winx64.msi → Outros/
+[18/05/2026 10:56:25] npp.8.9.5.Installer.x64.exe → Outros/
+[18/05/2026 10:56:25] NVIDIA_Broadcast_v2.0.0.23090415 (1).exe → Outros/
+[18/05/2026 10:56:25] NVIDIA_Broadcast_v2.0.0.23090415.exe → Outros/
+[18/05/2026 10:56:25] NVIDIA_Broadcast_v2.1.0.40430082.exe → Outros/
+[18/05/2026 10:56:25] organizador-arquivos.zip → Compactados/
+[18/05/2026 10:56:25] OverwolfInstaller.exe → Outros/
+[18/05/2026 10:56:25] python-3.11.9-amd64.exe → Outros/
+[18/05/2026 10:56:25] Radmin_VPN_1.4.4642.1.exe → Outros/
+[18/05/2026 10:56:25] RDAoficial Pack Audios #2 2025.rar → Compactados/
+[18/05/2026 10:56:25] share.png → Imagens/
+[18/05/2026 10:56:25] siteteste-main.zip → Compactados/
+[18/05/2026 10:56:25] smarters-player.apk → Outros/
+[18/05/2026 10:56:25] SteamSetup.exe → Outros/
+[18/05/2026 10:56:25] tiktok_live_studio-v0.60.2-win32-x64.exe → Outros/
+[18/05/2026 10:56:25] vcredist_V14_x64.exe → Outros/
+[18/05/2026 10:56:25] vcredist_V14_x86.exe → Outros/
+[18/05/2026 10:56:25] videoproc.exe → Outros/
+[18/05/2026 10:56:25] visualg3.0.7.rar → Compactados/
+[18/05/2026 10:56:25] wampserver3.4.0_x64.exe → Outros/
+[18/05/2026 10:56:25] winrar-x64-620br.exe → Outros/
+[18/05/2026 10:56:25] winrar-x64-710br.exe → Outros/
+[18/05/2026 10:56:25] www.CCBemPDF.com _ Hinário Nº5 CCB em Si Bemol.pdf → Documentos/
+[18/05/2026 10:56:25] xampp-windows-x64-8.2.12-0-VS16-installer (1).exe → Outros/
+[18/05/2026 10:56:25] xampp-windows-x64-8.2.12-0-VS16-installer.exe → Outros/
+[18/05/2026 10:56:25] ✅ Organização concluída. 59 arquivo(s) movido(s).
+
+[18/05/2026 10:59:55] -1.14-windows.xml → Outros/
+[18/05/2026 10:59:55] .gitconfig → Outros/
+[18/05/2026 10:59:55] .python_history → Outros/
+[18/05/2026 10:59:55] AMDRM_Install.log → Outros/
+[18/05/2026 10:59:55] mKdir → Outros/
